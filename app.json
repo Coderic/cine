@@ -1,0 +1,31 @@
+{
+  "name": "Cine",
+  "description": "Reserva de función de cine con asientos en tiempo real.",
+  "keywords": [
+    "relay",
+    "sala",
+    "tiempo-real"
+  ],
+  "website": "https://io.coderic.net/cine/",
+  "repository": "https://github.com/Coderic/cine",
+  "success_url": "/",
+  "env": {
+    "VITE_RELAY_URL": {
+      "description": "URL del gateway Relay. La demo la lee al construir el cliente.",
+      "value": "wss://demo.relay.coderic.net",
+      "required": false
+    }
+  },
+  "formation": {
+    "web": {
+      "quantity": 1,
+      "size": "basic"
+    }
+  },
+  "buildpacks": [
+    {
+      "url": "heroku/nodejs"
+    }
+  ],
+  "stack": "heroku-24"
+}
